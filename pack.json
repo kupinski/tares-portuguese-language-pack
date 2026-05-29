@@ -1,0 +1,80 @@
+{
+  "id": "pt",
+  "displayName": "Portuguese",
+  "nativeName": "Português (Brasil)",
+  "localeIdentifier": "pt",
+  "wordLength": 5,
+  "maxGuesses": 6,
+  "isRightToLeft": false,
+  "supportedScripts": [
+    "Latn"
+  ],
+  "keyboard": {
+    "rows": [
+      "qwertyuiop",
+      "asdfghjkl",
+      "zxcvbnm"
+    ],
+    "popupKeys": {
+      "a": "aáâãà",
+      "c": "cç",
+      "e": "eéê",
+      "i": "ií",
+      "o": "oóôõ",
+      "u": "uúü"
+    },
+    "enterKeyWidth": 1.5,
+    "deleteKeyWidth": 1.5
+  },
+  "commonnessFallback": {
+    "letterScores": {
+      "a": 1.0,
+      "b": 0.1901,
+      "c": 0.2554,
+      "d": 0.169,
+      "e": 0.5771,
+      "f": 0.1241,
+      "g": 0.1694,
+      "h": 0.0681,
+      "i": 0.571,
+      "j": 0.0664,
+      "k": 0.0053,
+      "l": 0.2939,
+      "m": 0.3022,
+      "n": 0.2631,
+      "o": 0.6493,
+      "p": 0.1921,
+      "q": 0.0158,
+      "r": 0.4574,
+      "s": 0.4797,
+      "t": 0.2634,
+      "u": 0.3802,
+      "v": 0.1102,
+      "w": 0.0018,
+      "x": 0.0508,
+      "y": 0.0058,
+      "z": 0.0637,
+      "à": 0.0003,
+      "á": 0.1526,
+      "â": 0.0037,
+      "ã": 0.0483,
+      "ç": 0.0326,
+      "é": 0.0475,
+      "ê": 0.0221,
+      "í": 0.0348,
+      "ó": 0.0344,
+      "ô": 0.0118,
+      "õ": 0.004,
+      "ú": 0.0197,
+      "ü": 0.0002
+    },
+    "rareLetters": [
+      "ü",
+      "à",
+      "w",
+      "â",
+      "õ"
+    ],
+    "unknownLetterScore": 0.2
+  }
+}
